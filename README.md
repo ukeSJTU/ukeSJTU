@@ -1,97 +1,77 @@
-# 👋 Hello, I'm ukeSJTU!
+# 👋 Hi, I'm Mingxi Lv (@ukeSJTU)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=440&lines=Computer+Science+Enthusiast;Always+Learning+New+Things;Open+Source+Contributor)](https://git.io/typing-svg)
+I'm a senior at Shanghai Jiao Tong University (SJTU) interested in AI, full-stack development, and systems programming. I build developer tools and web apps, and I write about what I learn at [ukeraser.is-a.dev](https://ukeraser.is-a.dev/).
 
-![Profile Views](https://komarev.com/ghpvc/?username=ukeSJTU&color=blueviolet&style=flat-square)
-[![GitHub followers](https://img.shields.io/github/followers/ukeSJTU?label=Followers&style=social)](https://github.com/ukeSJTU?tab=followers)
-[![GitHub Stars](https://img.shields.io/github/stars/ukeSJTU?label=Stars&style=social)](https://github.com/ukeSJTU)
+![Profile Views](https://komarev.com/ghpvc/?username=ukeSJTU&color=blueviolet&style=for-the-badge)
+[![GitHub followers](https://img.shields.io/github/followers/ukeSJTU?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=2563EB)](https://github.com/ukeSJTU?tab=followers)
+[![GitHub Stars](https://img.shields.io/github/stars/ukeSJTU?label=Stars&style=for-the-badge&logo=github&logoColor=white&color=AD6300)](https://github.com/ukeSJTU)
 
----
+## 🚀 Featured projects
 
-## 🚀 About Me
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Whoami](https://github.com/ukeSJTU/whoami) | Shows the IP address and connection details Cloudflare sees. Try the [web app](https://whoami.ukehome.top/) or get a JSON report from the command line. | TypeScript, Cloudflare Workers |
+| [CodeRadio](https://github.com/ukeSJTU/CodeRadio) · [coderadio.nvim](https://github.com/ukeSJTU/coderadio.nvim) | Listen to freeCodeCamp Code Radio and see what’s playing in the macOS menu bar or in Neovim. | Swift, Lua |
+| [Nomad](https://github.com/ukeSJTU/nomad) | Lets travelers search for flights, compare fares, and manage bookings with simulated payments and refunds. | TypeScript |
+| [Whisper](https://github.com/ukeSJTU/SJTU-CS3611) | A distributed chat system for private conversations and group chats, built for SJTU's computer networking course. | Python |
 
-🎓 Student at Shanghai Jiao Tong University (SJTU)  
-💻 Passionate about AI, Full-Stack Development, and System Programming  
-🌱 Working on full-stack web applications  
-🔧 Experienced with Python, TypeScript, C++, and various frameworks  
-📫 Feel free to reach out for collaborations or just a chat!
+## 🧪 Tools and experiments
 
----
+- [WebIlluminator](https://github.com/ukeSJTU/lumina-a11y) uses Gemini to find unlabeled controls in Chrome and add ARIA labels for screen readers.
+- [Zotctl](https://github.com/ukeSJTU/zotctl) is a MoonBit CLI and SDK for Zotero's local API. The current prototype runs an offline demo.
+- I wrote [Presentation Design Guidelines](https://github.com/ukeSJTU/PDG) to help AI agents plan and design slides.
+- I built [my website](https://github.com/ukeSJTU/ukeSJTU.github.io) with Next.js and Content Collections to share project notes and tutorials.
 
-## 📊 GitHub Statistics
+## 📚 Coursework and practice
 
-[![GitHub Stats](https://raw.githubusercontent.com/ukeSJTU/ukeSJTU/output/github-stats.svg)](https://github.com/ukeSJTU)
+<details>
+<summary>Browse coursework, coding exercises, and implementations from scratch</summary>
 
----
+- **Shanghai Jiao Tong University** · [Data structures](https://github.com/ukeSJTU/SJTU-CS2602) · [AI assignments and billiards project](https://github.com/ukeSJTU/SJTU-AI3603) · [ICE2606 labs](https://github.com/ukeSJTU/SJTU-ICE2606)
+- **UC Berkeley course materials** · [EE120](https://github.com/ukeSJTU/UCB-EE120)
+- **[CodeCrafters](https://codecrafters.io/)** · I used Python to build parts of [Git](https://github.com/ukeSJTU/codecrafters-git-python), [SQLite](https://github.com/ukeSJTU/codecrafters-sqlite-python), and a [shell](https://github.com/ukeSJTU/codecrafters-shell-python)
+- **[Exercism](https://github.com/ukeSJTU/ExercismBackup)** · Solutions to programming exercises across languages
 
-## 🎯 Featured Repositories
+</details>
 
-### Personal Projects & Applications
+## 🛠️ Technologies and tools
 
--   **[ukeSJTU](https://github.com/ukeSJTU/ukeSJTU)** - My personal website and portfolio | `markdown`
--   **[clc-db](https://github.com/ukeSJTU/clc-db)** - Database management tool | `JavaScript`
--   **[Exercism](https://github.com/ukeSJTU/ExercismBackup)** - My solutions to Exercism coding exercises | `Multi`
--   **[WebIlluminator](https://github.com/ukeSJTU/lumina-a11y)** - A web extension that fixes broken a11y issues | `JavaScript`
+**Languages**
 
-### Tools & Utilities
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Swift](https://img.shields.io/badge/-Swift-CC4320?style=for-the-badge&logo=swift&logoColor=white)
+![Lua](https://img.shields.io/badge/-Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+![Go](https://img.shields.io/badge/-Go-007D9C?style=for-the-badge&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/-Rust-252525?style=for-the-badge&logo=rust&logoColor=white)
+![MoonBit](https://img.shields.io/badge/-MoonBit-5037AD?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/-Java-A34124?style=for-the-badge&logo=openjdk&logoColor=white)
+![Typst](https://img.shields.io/badge/-Typst-137E8D?style=for-the-badge&logo=typst&logoColor=white)
 
--   **[coderadio.nvim](https://github.com/ukeSJTU/coderadio.nvim)** - Listen to freeCodeCamp's Code Radio in Neovim | `Lua`
--   **[reqtrace](https://github.com/ukeSJTU/reqtrace)** - Trace between requirements and test cases | `Rust`
--   **[Docset4Dash](https://github.com/ukeSJTU/Docset4Dash)** - Convert docs to Dash docset format | `GitHub Actions`
+**Web**
 
-### Academic & Course Projects
+![React](https://img.shields.io/badge/-React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-0E7490?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Django](https://img.shields.io/badge/-Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-007F73?style=for-the-badge&logo=fastapi&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare%20Workers-A84200?style=for-the-badge&logo=cloudflareworkers&logoColor=white)
 
--   **[SJTU-CS3324-Final](https://github.com/ukeSJTU/CS3324-IQA)** - Multi-scale feature pyramid network for image quality assessment | `TeX`
--   **[SJTU-CS2602](https://github.com/ukeSJTU/CS2602)** - Data Structures course materials and homework solutions | `C++`
--   **[SJTU-AI3603-HW1](https://github.com/ukeSJTU/AI3603-HW1)** - Artificial Intelligence course homework solutions | `Python`
--   **[SJTU-ICE2606](https://github.com/ukeSJTU/ICE2606)** - Lab instructions and solutions | `Python`
--   **[SJTU-CS3611-whisper](https://github.com/ukeSJTU/whisper)** - Lab instructions and solutions | `Python`
--   **[SJTU-CS3604-Final](https://github.com/ukeSJTU/Nomad)** - Modern online travel agency platform | `TypeScript`
--   **[UCB-EE120](https://github.com/ukeSJTU/EE120)** - UC Berkeley EE120 course backup | `Course Materials`
+**Development**
 
-### CodeCrafters Series
+![Git](https://img.shields.io/badge/-Git-C73921?style=for-the-badge&logo=git&logoColor=white)
+![Neovim](https://img.shields.io/badge/-Neovim-39732E?style=for-the-badge&logo=neovim&logoColor=white)
+![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge)
+![Docker](https://img.shields.io/badge/-Docker-1565C0?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-> [CodeCraters](https://codecrafters.io/) is a really fun platform to learn low-level programming by building things from scratch! Below are my solutions to some of their projects.
+## 📊 GitHub activity
 
--   **Git** - Learn about git objects, plumbing commands and more | [`python`](https://github.com/ukeSJTU/codecrafters-git-python)
--   **Sqlite** - Learn about SQL syntax, SQLite's file format, B-trees and more | [`python`](https://github.com/ukeSJTU/codecrafters-sqlite-python)
--   **Shell** - Learn about parsing shell commands, executing programs and more | [`python`](https://github.com/ukeSJTU/codecrafters-shell-python)
+[![GitHub statistics](https://raw.githubusercontent.com/ukeSJTU/ukeSJTU/output/github-stats.svg)](https://github.com/ukeSJTU)
 
----
-
-## 🛠️ Technologies & Tools
-
-**Programming Languages**
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Typst](https://img.shields.io/badge/-Typst-FF3E00?style=flat-square&logo=typst&logoColor=white)
-
-**Frameworks & Libraries**
-
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
----
-
-## 📈 Contribution Activity
-
-![Snake animation](https://github.com/ukeSJTU/ukeSJTU/blob/output/github-contribution-grid-snake.svg)
-
----
-
-### 💡 _"Code is like humor. When you have to explain it, it's bad."_ – Cory House
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ukeSJTU/ukeSJTU/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Snake animation of my GitHub contributions" src="https://raw.githubusercontent.com/ukeSJTU/ukeSJTU/output/github-contribution-grid-snake.svg">
+</picture>

@@ -45,7 +45,6 @@ I'm a senior at Shanghai Jiao Tong University (SJTU) interested in AI, full-stac
 ![Lua](https://img.shields.io/badge/-Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
 ![Go](https://img.shields.io/badge/-Go-007D9C?style=for-the-badge&logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/-Rust-252525?style=for-the-badge&logo=rust&logoColor=white)
-![MoonBit](https://img.shields.io/badge/-MoonBit-5037AD?style=for-the-badge)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/-Java-A34124?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Typst](https://img.shields.io/badge/-Typst-137E8D?style=for-the-badge&logo=typst&logoColor=white)
@@ -63,7 +62,6 @@ I'm a senior at Shanghai Jiao Tong University (SJTU) interested in AI, full-stac
 
 ![Git](https://img.shields.io/badge/-Git-C73921?style=for-the-badge&logo=git&logoColor=white)
 ![Neovim](https://img.shields.io/badge/-Neovim-39732E?style=for-the-badge&logo=neovim&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge)
 ![Docker](https://img.shields.io/badge/-Docker-1565C0?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
